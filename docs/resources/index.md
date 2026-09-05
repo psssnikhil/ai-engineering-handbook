@@ -60,6 +60,9 @@ Jump directly to a dedicated resource guide combining **landmark papers, top Git
 
 ## 📰 Blogs & Newsletters
 
+- **[AI Weekly](https://aiweekly.co/)**
+  Three-times-weekly intelligence ranking and explaining what AI experts and organizations are reading and sharing across models, agents, research, funding, and policy.
+
 - **[Chip Huyen's Blog](https://huyenchip.com/blog/)**  
   In-depth articles on ML systems design, real-time machine learning, and moving AI from prototype to production.
 - **[Eugene Yan's Blog](https://eugeneyan.com/)**  
